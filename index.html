@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beautiful Smiles by Linden G. Stevens DDS | Norco, CA</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (CDN for convenience; can be replaced with a build pipeline later) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    h1, h2, h3 { font-family: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; }
+  </style>
+
+  <!-- Basic SEO / OpenGraph (optional, but harmless) -->
+  <meta name="description" content="Beautiful Smiles by Linden G. Stevens DDS—Norco, CA. Request an appointment today for gentle, family-focused dental care and premium cosmetic results." />
+  <meta property="og:title" content="Beautiful Smiles by Linden G. Stevens DDS" />
+  <meta property="og:description" content="Norco’s 5-star rated dental practice for healthy, beautiful smiles." />
+</head>
+
+<body class="bg-white text-[#0f172a]">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50">
+    <div class="bg-white/85 backdrop-blur-xl border-b border-[#0ea5e9]/10">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between gap-3">
+          <a href="#top" class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-[#0f172a] text-white grid place-items-center shadow-sm">
+              <span aria-hidden="true" class="text-lg">🦷</span>
+            </div>
+            <div class="leading-tight">
+              <div class="text-[15px] sm:text-[17px] font-bold tracking-tight">Beautiful Smiles</div>
+              <div class="hidden sm:block text-[12px] text-[#0f172a]/70">Linden G. Stevens DDS · Norco, CA</div>
+            </div>
+          </a>
+
+          <div class="flex items-center gap-3">
+            <nav class="hidden md:flex items-center gap-6 text-sm">
+              <a href="#services" class="text-[#0f172a]/70 hover:text-[#0f172a] transition">Services</a>
+              <a href="#doctor" class="text-[#0f172a]/70 hover:text-[#0f172a] transition">Meet the Doctor</a>
+              <a href="#reviews" class="text-[#0f172a]/70 hover:text-[#0f172a] transition">Reviews</a>
+            </nav>
+
+            <a href="tel:+19517354110" class="hidden sm:inline-flex items-center gap-2 rounded-xl px-4 py-2.5 bg-[#0f172a] text-white text-sm font-semibold shadow-sm hover:shadow-md transition">
+              <span class="inline-block h-2 w-2 rounded-full bg-[#0ea5e9]" aria-hidden="true"></span>
+              <span>Call Now: <span class="font-bold">+1 951-735-4110</span></span>
+            </a>
+
+            <a href="#appointment" class="sm:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl bg-[#0f172a] text-white shadow-sm hover:shadow-md transition" aria-label="Request appointment">
+              <span aria-hidden="true">📅</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-[#0ea5e9]/25 blur-3xl"></div>
+        <div class="absolute -bottom-32 -right-24 h-96 w-96 rounded-full bg-[#0f172a]/10 blur-3xl"></div>
+      </div>
+
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+          <div data-aos="fade-right">
+
+
+            <div class="inline-flex items-center gap-2 rounded-full border border-[#0ea5e9]/20 bg-[#0ea5e9]/10 px-4 py-2 text-sm text-[#0f172a]/80">
+              <svg aria-hidden="true" class="h-5 w-5 text-[#0ea5e9]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2l3.1 6.6 7.3 1.1-5.3 5.2 1.3 7.3L12 18.7 5.6 22.2l1.3-7.3L1.6 9.7l7.3-1.1L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+              </svg>
+              <span class="font-semibold">Google Rating · 5.0</span>
+              <span class="hidden sm:inline">|</span>
+              <span class="hidden sm:inline">45+ verified reviews</span>
+            </div>
+
+            <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-[#0f172a]">
+              Norco’s 5-Star Rated Practice for Flawless, Healthy Smiles.
+            </h1>
+
+            <p class="mt-5 text-base sm:text-lg leading-relaxed text-[#0f172a]/75 max-w-xl">
+              Led by Dr. Linden G. Stevens, DDS. We combine world-class cosmetic artistry with gentle family dental care. 45+ perfect reviews.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:items-center">
+              <a href="#appointment" class="inline-flex justify-center items-center gap-2 rounded-2xl bg-[#0f172a] text-white px-6 py-3.5 font-semibold shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
+                <svg aria-hidden="true" class="h-5 w-5 text-[#0ea5e9]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2l1.2 6.1L19 9.3l-5.8 1.2L12 16l-1.2-5.5L5 9.3l5.8-1.2L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                </svg>
+                <span>Request Appointment</span>
+              </a>
+
+              <a href="#reviews" class="inline-flex justify-center items-center gap-2 rounded-2xl border border-[#0f172a]/15 bg-white px-6 py-3.5 font-semibold text-[#0f172a] shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
+                <svg aria-hidden="true" class="h-5 w-5 text-[#0ea5e9]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M21 12c0 4.4-4 8-9 8-1.1 0-2.2-.2-3.2-.6L3 20l.8-3.7C3.3 15.2 3 13.6 3 12c0-4.4 4-8 9-8s9 3.6 9 8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <path d="M8 12h.01M12 12h.01M16 12h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                </svg>
+                <span>View Our Reviews</span>
+              </a>
+            </div>
+
+          <div class="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-xl">
+              <div class="rounded-2xl border border-[#0ea5e9]/15 bg-white/70 p-4" data-aos="fade-up">
+                <div class="text-sm font-semibold text-[#0f172a]">Gentle Care</div>
+                <div class="text-sm text-[#0f172a]/70 mt-1">Patient-first comfort</div>
+              </div>
+              <div class="rounded-2xl border border-[#0ea5e9]/15 bg-white/70 p-4">
+                <div class="text-sm font-semibold text-[#0f172a]">Cosmetic Craft</div>
+                <div class="text-sm text-[#0f172a]/70 mt-1">Beautiful, natural results</div>
+              </div>
+              <div class="rounded-2xl border border-[#0ea5e9]/15 bg-white/70 p-4">
+                <div class="text-sm font-semibold text-[#0f172a]">Local Reputation</div>
+                <div class="text-sm text-[#0f172a]/70 mt-1">Norco trusted for years</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative isolate">
+          <div class="rounded-[28px] bg-[#0f172a] p-2 shadow-sm relative z-[1]">
+              <div class="rounded-[24px] overflow-hidden relative z-10">
+                <img
+                  src="dentist2.png"
+                  alt="Bright dental office aesthetic"
+                  class="h-[360px] sm:h-[420px] w-full object-cover relative"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/70 via-[#0f172a]/15 to-transparent"></div>
+                <div class="absolute bottom-4 left-4 right-4">
+                <div class="flex items-center justify-between gap-3">
+                    <div class="relative z-20 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 px-4 py-3 text-white">
+                      <div class="text-xs uppercase tracking-wider opacity-90">Patient Experience</div>
+                      <div class="mt-1 font-semibold text-lg">Comfort-Driven Dentistry</div>
+                    </div>
+                    <div class="hidden sm:block rounded-2xl bg-[#0ea5e9]/90 px-4 py-3 text-[#0f172a] font-semibold">
+                      <span class="text-sm">Book in minutes</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute -bottom-6 -left-6 hidden lg:block">
+              <div class="rounded-3xl bg-white border border-[#0ea5e9]/20 shadow-sm p-2">
+                <div class="rounded-2xl overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=700&q=80"
+                    alt="Dentist headshot placeholder"
+                    class="h-[150px] w-[170px] object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute -top-6 -right-6 hidden md:block">
+              <div class="rounded-3xl bg-white/80 backdrop-blur-xl border border-[#0ea5e9]/20 shadow-sm px-4 py-3">
+                <div class="flex items-center gap-2">
+                <svg aria-hidden="true" class="h-5 w-5 text-[#0ea5e9]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 4h10l-1 6c-.2 1.2-1.3 2-2.5 2h-3c-1.2 0-2.3-.8-2.5-2L7 4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <path d="M9 20h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                </svg>
+                  <div>
+                    <div class="text-sm font-semibold">Premium, Clean, Clinical</div>
+                    <div class="text-xs text-[#0f172a]/65">Modern comfort standards</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Stripe -->
+    <section id="reviews" class="relative">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 -mt-6">
+        <div class="rounded-[26px] bg-[#0f172a] text-white shadow-sm overflow-hidden border border-white/10">
+          <div class="p-5 sm:p-6 md:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="flex items-start gap-3">
+              <div class="h-11 w-11 rounded-2xl bg-[#0ea5e9] text-[#0f172a] grid place-items-center font-bold shadow-sm" aria-hidden="true">⭐</div>
+              <div>
+                <div class="text-sm uppercase tracking-widest text-white/70">Social Proof</div>
+                <div class="mt-1 text-lg sm:text-xl font-semibold">5.0/5.0 Google Rating | 45+ Verified Patient Reviews</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <a href="#appointment" class="inline-flex items-center justify-center rounded-2xl bg-[#0ea5e9] text-[#0f172a] font-semibold px-5 py-3 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
+                Request Appointment
+              </a>
+              <a href="#services" class="hidden sm:inline-flex items-center justify-center rounded-2xl border border-white/20 bg-white/5 text-white font-semibold px-5 py-3 hover:bg-white/10 transition">
+                Explore Services
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services -->
+    <section id="services" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="text-center">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-[#0f172a]">Core Services</h2>
+        <p class="mt-3 text-[#0f172a]/70 max-w-2xl mx-auto">
+          Premium results with gentle, clinical precision—everything designed for confident, healthy smiles.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <article class="group rounded-[26px] border border-[#0ea5e9]/20 bg-white p-6 shadow-sm hover:shadow-md transition transform hover:-translate-y-1">
+          <div class="flex items-center justify-between gap-4">
+            <div class="h-12 w-12 rounded-2xl bg-[#0ea5e9]/15 grid place-items-center text-[#0ea5e9]">
+              <span aria-hidden="true">✨</span>
+            </div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[#0f172a]/50">Cosmetic</div>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-[#0f172a] group-hover:text-[#0ea5e9] transition">Cosmetic Dentistry</h3>
+          <p class="mt-2 text-sm sm:text-[15px] text-[#0f172a]/70 leading-relaxed">Teeth Whitening &amp; Porcelain Veneers</p>
+          <ul class="mt-5 space-y-2 text-sm text-[#0f172a]/70">
+            <li class="flex gap-2"><span class="text-[#0ea5e9]" aria-hidden="true">✓</span><span>Natural-looking shade matching</span></li>
+            <li class="flex gap-2"><span class="text-[#0ea5e9]" aria-hidden="true">✓</span><span>Comfort-first appointments</span></li>
+          </ul>
+        </article>
+
+        <article class="group rounded-[26px] border border-[#0ea5e9]/20 bg-white p-6 shadow-sm hover:shadow-md transition transform hover:-translate-y-1">
+          <div class="flex items-center justify-between gap-4">
+            <div class="h-12 w-12 rounded-2xl bg-[#0ea5e9]/15 grid place-items-center text-[#0ea5e9]">
+              <span aria-hidden="true">🛠️</span>
+            </div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[#0f172a]/50">Restorative</div>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-[#0f172a] group-hover:text-[#0ea5e9] transition">Advanced Restorations</h3>
+          <p class="mt-2 text-sm sm:text-[15px] text-[#0f172a]/70 leading-relaxed">Dental Implants &amp; Crowns</p>
+          <ul class="mt-5 space-y-2 text-sm text-[#0f172a]/70">
+            <li class="flex gap-2"><span class="text-[#0ea5e9]" aria-hidden="true">✓</span><span>Long-term stability focus</span></li>
+            <li class="flex gap-2"><span class="text-[#0ea5e9]" aria-hidden="true">✓</span><span>Expert fit &amp; finishing</span></li>
+          </ul>
+        </article>
+
+        <article class="group rounded-[26px] border border-[#0ea5e9]/20 bg-white p-6 shadow-sm hover:shadow-md transition transform hover:-translate-y-1">
+          <div class="flex items-center justify-between gap-4">
+            <div class="h-12 w-12 rounded-2xl bg-[#0ea5e9]/15 grid place-items-center text-[#0ea5e9]">
+              <span aria-hidden="true">🧡</span>
+            </div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[#0f172a]/50">Preventive</div>
+          </div>
+          <h3 class="mt-4 text-xl font-semibold text-[#0f172a] group-hover:text-[#0ea5e9] transition">Preventive &amp; Family Care</h3>
+          <p class="mt-2 text-sm sm:text-[15px] text-[#0f172a]/70 leading-relaxed">Routine cleanings &amp; exams</p>
+          <ul class="mt-5 space-y-2 text-sm text-[#0f172a]/70">
+            <li class="flex gap-2"><span class="text-[#0ea5e9]" aria-hidden="true">✓</span><span>Gentle, thorough checkups</span></li>
+            <li class="flex gap-2"><span class="text-[#0ea5e9]" aria-hidden="true">✓</span><span>Clear, reassuring guidance</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Meet the Doctor -->
+    <section id="doctor" class="bg-[#0f172a] text-white">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <div class="rounded-[28px] overflow-hidden border border-white/10 shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=1400&q=80"
+                alt="Dentist portrait placeholder"
+                class="h-[360px] sm:h-[420px] w-full object-cover"
+                loading="lazy"
+              />
+              <div class="p-5 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/60 to-transparent">
+                <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm">
+                  <span class="text-[#0ea5e9]" aria-hidden="true">🌿</span>
+                  <span class="font-semibold">Friendly · Clinical · Reassuring</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="text-sm uppercase tracking-widest text-white/70">Meet the Doctor</div>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">A gentle approach—built for long-term comfort.</h2>
+
+            <div class="mt-6 rounded-[26px] bg-white/5 border border-white/10 p-6 sm:p-7">
+              <p class="text-base sm:text-lg leading-relaxed text-white/90">
+                “At Beautiful Smiles, our goal is simple: help you feel calm, cared for, and confident.
+                From your very first visit to your long-term dental plan, we focus on gentle care, thoughtful
+                explanations, and elite results that last. Norco patients choose us for the same reason we’re proud of—comfort and quality, every time.”
+              </p>
+
+              <div class="mt-6 flex items-center gap-3">
+                <div class="h-10 w-10 rounded-2xl bg-[#0ea5e9]/20 grid place-items-center border border-[#0ea5e9]/30" aria-hidden="true">
+                  <span>🦷</span>
+                </div>
+                <div>
+                  <div class="font-semibold">Dr. Linden G. Stevens, DDS</div>
+                  <div class="text-sm text-white/70">Beautiful Smiles · Norco, CA</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="#appointment" class="inline-flex items-center justify-center rounded-2xl bg-[#0ea5e9] text-[#0f172a] font-semibold px-6 py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
+                Request Appointment
+              </a>
+              <a href="#services" class="inline-flex items-center justify-center rounded-2xl border border-white/15 bg-white/5 text-white font-semibold px-6 py-3.5 hover:bg-white/10 transition">
+                Browse Services
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conversion Form -->
+    <section id="appointment" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="text-center">
+        <div class="inline-flex items-center gap-2 rounded-full border border-[#0ea5e9]/20 bg-[#0ea5e9]/10 px-4 py-2 text-sm text-[#0f172a]/80">
+                <svg aria-hidden="true" class="h-5 w-5 text-[#0ea5e9]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 3v2M17 3v2M4 8h20M6 5h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8 12h3v3H8v-3z" fill="currentColor" opacity="0.25"/>
+                  <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                </svg>
+          <span class="font-semibold">Book a Visit</span>
+        </div>
+        <h2 class="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight text-[#0f172a]">Request Your Appointment</h2>
+        <p class="mt-3 text-[#0f172a]/70 max-w-2xl mx-auto">
+          Tell us what you need. We’ll help you schedule a time that fits your comfort.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-5">
+        <div class="lg:col-span-3">
+          <div class="rounded-[28px] border border-[#0ea5e9]/20 bg-white shadow-sm p-6 sm:p-8">
+            <form id="appointment-form" class="space-y-5" action="#" method="post">
+              <div>
+                <label for="name" class="block text-sm font-semibold text-[#0f172a]/80">Name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" class="mt-2 w-full rounded-2xl border border-[#0f172a]/15 bg-white px-4 py-3.5 outline-none focus:ring-4 focus:ring-[#0ea5e9]/20 focus:border-[#0ea5e9]" placeholder="Your full name" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="email" class="block text-sm font-semibold text-[#0f172a]/80">Email</label>
+                  <input id="email" name="email" type="email" required autocomplete="email" class="mt-2 w-full rounded-2xl border border-[#0f172a]/15 bg-white px-4 py-3.5 outline-none focus:ring-4 focus:ring-[#0ea5e9]/20 focus:border-[#0ea5e9]" placeholder="you@example.com" />
+                </div>
+
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-[#0f172a]/80">Phone</label>
+                  <input id="phone" name="phone" type="tel" required autocomplete="tel" class="mt-2 w-full rounded-2xl border border-[#0f172a]/15 bg-white px-4 py-3.5 outline-none focus:ring-4 focus:ring-[#0ea5e9]/20 focus:border-[#0ea5e9]" placeholder="(951) 555-0123" />
+                </div>
+              </div>
+
+              <div>
+                <label for="reason" class="block text-sm font-semibold text-[#0f172a]/80">Reason for Visit</label>
+                <select id="reason" name="reason" class="mt-2 w-full rounded-2xl border border-[#0f172a]/15 bg-white px-4 py-3.5 outline-none focus:ring-4 focus:ring-[#0ea5e9]/20 focus:border-[#0ea5e9]">
+                  <option value="" selected disabled>Select a reason</option>
+                  <option>Cosmetic</option>
+                  <option>Cleaning</option>
+                  <option>Emergency</option>
+                  <option>Consultation</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="notes" class="block text-sm font-semibold text-[#0f172a]/80">Optional Notes</label>
+                <textarea id="notes" name="notes" rows="4" class="mt-2 w-full rounded-2xl border border-[#0f172a]/15 bg-white px-4 py-3.5 outline-none focus:ring-4 focus:ring-[#0ea5e9]/20 focus:border-[#0ea5e9]" placeholder="Anything we should know? (e.g., preferred days/times, sensitivity, concerns)"></textarea>
+              </div>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-[#0f172a] text-white px-6 py-3.5 font-semibold shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
+                  <svg aria-hidden="true" class="h-5 w-5 text-[#0ea5e9]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                    <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                  </svg>
+                <span>Submit Request</span>
+              </button>
+
+              <p id="form-status" class="text-sm text-[#0f172a]/60 text-center" aria-live="polite"></p>
+
+              <p class="text-xs text-[#0f172a]/50 text-center">
+                By submitting, you agree to be contacted about your request. This form does not provide emergency services.
+              </p>
+            </form>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-2">
+          <div class="rounded-[28px] border border-[#0ea5e9]/20 bg-[#0f172a] text-white shadow-sm p-6 sm:p-8">
+            <div class="text-sm uppercase tracking-widest text-white/60">Fast Contact</div>
+            <h3 class="mt-2 text-2xl sm:text-3xl font-semibold">Prefer to talk?</h3>
+
+            <div class="mt-4 space-y-3">
+              <a href="tel:+19517354110" class="block rounded-2xl bg-white/5 border border-white/10 px-4 py-3.5 hover:bg-white/10 transition">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="font-semibold">Call: +1 951-735-4110</div>
+                  <div class="text-[#0ea5e9] font-bold" aria-hidden="true">☎</div>
+                </div>
+                <div class="mt-1 text-sm text-white/70">We’ll help schedule your visit.</div>
+              </a>
+
+              <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3.5">
+                <div class="flex items-center gap-3">
+                  <div class="h-10 w-10 rounded-2xl bg-[#0ea5e9]/20 border border-[#0ea5e9]/30 grid place-items-center" aria-hidden="true">🕒</div>
+                  <div>
+                    <div class="font-semibold">Working Hours</div>
+                    <div class="mt-1 text-sm text-white/70">Mon–Fri: 8:30am–5:00pm</div>
+                    <div class="text-sm text-white/70">Sat: 9:00am–1:00pm</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <div class="flex items-center gap-3">
+                <div class="h-12 w-12 rounded-3xl bg-[#0ea5e9] text-[#0f172a] grid place-items-center" aria-hidden="true">⭐</div>
+                <div>
+                  <div class="text-sm text-white/70 uppercase tracking-widest">Google Verified</div>
+                  <div class="font-semibold text-lg">5.0 rating · 45+ reviews</div>
+                </div>
+              </div>
+
+              <div class="mt-4 rounded-2xl bg-white/5 border border-white/10 p-4">
+                <div class="text-sm font-semibold">What to expect</div>
+                <ul class="mt-2 space-y-2 text-sm text-white/75">
+                  <li class="flex gap-2"><span aria-hidden="true">✓</span><span>Comfort-first visit planning</span></li>
+                  <li class="flex gap-2"><span aria-hidden="true">✓</span><span>Clear, reassuring next steps</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f172a] text-white mt-0">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid gap-8 md:grid-cols-4">
+          <div class="md:col-span-2">
+            <div class="flex items-center gap-3">
+              <div class="h-11 w-11 rounded-2xl bg-[#0ea5e9]/20 border border-[#0ea5e9]/30 grid place-items-center" aria-hidden="true">🦷</div>
+              <div>
+                <div class="font-semibold text-xl">Beautiful Smiles</div>
+                <div class="text-white/70">by Linden G. Stevens DDS</div>
+              </div>
+            </div>
+
+            <p class="mt-4 text-sm sm:text-[15px] text-white/70 leading-relaxed max-w-md">
+              Premium, clinical dentistry—delivered with gentle reassurance. Trusted across Norco for healthy, confident smiles.
+            </p>
+          </div>
+
+          <div>
+            <div class="text-sm uppercase tracking-widest text-white/60">Address</div>
+            <div class="mt-2 font-semibold">Norco, CA 92860</div>
+            <div class="mt-3 text-sm text-white/70">Serving Norco &amp; surrounding areas.</div>
+          </div>
+
+          <div>
+            <div class="text-sm uppercase tracking-widest text-white/60">Working Hours</div>
+            <div class="mt-2 font-semibold">Mon–Fri: 8:30am–5:00pm</div>
+            <div class="mt-1 font-semibold">Sat: 9:00am–1:00pm</div>
+          </div>
+
+          <div>
+            <div class="text-sm uppercase tracking-widest text-white/60">Phone</div>
+            <a href="tel:+19517354110" class="mt-2 inline-flex items-center gap-2 rounded-2xl bg-white/5 border border-white/10 px-4 py-3 font-semibold hover:bg-white/10 transition">
+              <span aria-hidden="true">☎</span>
+              <span>+1 951-735-4110</span>
+            </a>
+            <div class="mt-3 text-sm text-white/70">For appointments &amp; scheduling help.</div>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="text-sm text-white/70">&copy; <span id="year"></span> Beautiful Smiles by Linden G. Stevens DDS. All rights reserved.</div>
+          <div class="text-sm text-white/60">Please seek urgent care for emergencies.</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Init AOS for subtle, elegant scroll animations
+    AOS.init({
+      duration: 800,
+      easing: 'ease-out-cubic',
+      once: true,
+      mirror: false
+    });
+
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+
+    // Lightweight frontend submission UX (no backend)
+    const form = document.getElementById('appointment-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const phone = form.phone.value.trim();
+      const reason = form.reason.value;
+
+      if (!name || !email || !phone || !reason) {
+        status.textContent = 'Please complete all required fields.';
+        status.className = 'text-sm text-[#0f172a]/70 text-center';
+        return;
+      }
+
+      status.textContent = 'Request received! We’ll reach out soon to confirm your appointment.';
+      status.className = 'text-sm text-[#0f172a]/70 text-center font-semibold';
+
+      // Optional: clear form after a beat
+      setTimeout(() => {
+        form.reset();
+      }, 600);
+    });
+  </script>
+</body>
+</html>
+
